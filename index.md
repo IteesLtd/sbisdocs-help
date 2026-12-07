@@ -17,6 +17,7 @@ permalink: /
 - [Что делает приложение]({{ "/about/" | relative_url }})
 - [С чего начать]({{ "/start/" | relative_url }})
 - [Права приложения в Saby]({{ "/saby/" | relative_url }})
+- [Верхнее меню]({{ "/top-menu/" | relative_url }})
 
 ## Исходящие УПД
 
@@ -47,4 +48,4 @@ permalink: /
 
 ## Поддержка
 
-Не нашли ответа — [напишите нам]({{ "/support/" | relative_url }}).
+Как написать нам — [Поддержка]({{ "/support/" | relative_url }}).
