@@ -1,5 +1,5 @@
-title: УПД из сделки в СБИС без ручного ввода
-description: Справка приложения «УПД из сделки в СБИС без ручного ввода» для Битрикс24
+title: Сделки и СБИС: УПД туда, входящие обратно
+description: Справка приложения «Сделки и СБИС: УПД туда, входящие обратно» для Битрикс24
 lang: ru
 remote_theme: just-the-docs/just-the-docs@v0.10.1
 plugins:
@@ -11,7 +11,7 @@ search:
 heading_anchors: true
 back_to_top: true
 back_to_top_text: "Наверх"
-footer_content: "«УПД из сделки в СБИС без ручного ввода» для Битрикс24 · Не нашли ответа — кнопка «Поддержка» в приложении"
+footer_content: "«Сделки и СБИС: УПД туда, входящие обратно» для Битрикс24 · Не нашли ответа — кнопка «Поддержка» в приложении"
 color_scheme: bitrix
 logo: "/assets/img/logo.png"
 callouts_level: quiet
